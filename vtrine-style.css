@@ -1,0 +1,85 @@
+:root {
+    --bg-black: #000000;
+    --card-bg: #121212;
+    --spotify-green: #1ed760;
+    --trial-pink: #f8d7da;
+    --text-white: #ffffff;
+    --text-muted: #a7a7a7;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+}
+
+.logo { font-weight: 900; font-size: 1.2rem; display: flex; align-items: center; gap: 8px; }
+.logo i { color: var(--spotify-green); fill: var(--spotify-green); }
+
+nav { display: flex; gap: 30px; align-items: center; }
+nav a { color: var(--text-white); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+
+/* Main Content Paywall */
+.content { text-align: center; padding: 60px 20px; }
+h1 { font-size: 3rem; font-weight: 900; margin-bottom: 10px; }
+.subtitle { color: var(--text-muted); margin-bottom: 50px; }
+
+.pricing-grid { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
+
+.price-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: left;
+    border: 1px solid #282828;
+}
+
+.badge-card { font-size: 0.7rem; font-weight: 800; background: #333; padding: 4px 10px; border-radius: 4px; display: inline-block; margin-bottom: 15px; }
+.pro-badge { background: #0d6efd; }
+
+.price-detail { font-weight: 800; font-size: 1.1rem; margin: 10px 0; }
+hr { border: 0; border-top: 1px solid #282828; margin: 20px 0; }
+
+ul { list-style: none; padding: 0; min-height: 120px; }
+ul li { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; color: var(--text-white); font-size: 0.9rem; }
+ul li i { color: var(--spotify-green); width: 16px; }
+
+.btn-pay-trial, .btn-pay-pro, .btn-continue {
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.btn-pay-trial { background: var(--trial-pink); color: #000; }
+.btn-pay-pro { background: var(--spotify-green); color: #000; }
+.btn-continue { background: var(--spotify-green); color: #000; font-size: 1rem; }
+
+/* Login Specific */
+.login-body { display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.login-container { width: 100%; max-width: 400px; text-align: center; }
+.login-logo { width: 40px; height: 40px; color: white; margin-bottom: 20px; }
+.form-group { text-align: left; margin-bottom: 20px; }
+.form-group label { display: block; font-weight: 700; margin-bottom: 8px; font-size: 0.9rem; }
+.form-group input { width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #727272; background: #121212; color: white; box-sizing: border-box; }
+
+.divider { margin: 25px 0; color: var(--text-muted); position: relative; }
+.social-buttons { display: flex; flex-direction: column; gap: 12px; }
+.social-btn { background: none; border: 1px solid #727272; color: white; padding: 12px; border-radius: 50px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; }
+
+.foot-link { margin-top: 30px; color: var(--text-muted); }
+.foot-link a { color: white; font-weight: 700; }

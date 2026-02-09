@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OX PRO - Tarifs</title>
+    <link rel="stylesheet" href="vitrine-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="paywall-body">
+
+    <header class="main-header">
+        <div class="logo"><i data-lucide="zap"></i> OX PRO</div>
+        <nav>
+            <a href="#">Abonnements Premium</a>
+            <a href="#">Assistance</a>
+            <a href="login.html" class="btn-nav-login">Connexion</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>Votre rentabilité sans limites.</h1>
+        <p class="subtitle">Accédez à l'expertise IA, l'historique illimité et les calculs de marge personnalisés.</p>
+
+        <div class="pricing-grid">
+            <div class="price-card trial">
+                <div class="badge-card">0 Essai Découverte</div>
+                <h2>Essai Découverte</h2>
+                <p class="price-detail">0€ pendant 7 jours</p>
+                <hr>
+                <ul>
+                    <li><i data-lucide="check"></i> 1er dossier offert</li>
+                    <li><i data-lucide="check"></i> Rapport PDF inclus</li>
+                    <li><i data-lucide="check"></i> Annuler à tout moment</li>
+                </ul>
+                <button class="btn-pay-trial" onclick="window.location.href='login.html'">Essayer gratuitement</button>
+            </div>
+
+            <div class="price-card pro">
+                <div class="badge-card pro-badge">Professionnel</div>
+                <h2>Professionnel</h2>
+                <p class="price-detail">29€ par mois</p>
+                <hr>
+                <ul>
+                    <li><i data-lucide="check"></i> Historique illimité</li>
+                    <li><i data-lucide="check"></i> Expertise IA avancée</li>
+                    <li><i data-lucide="check"></i> Support prioritaire</li>
+                </ul>
+                <button class="btn-pay-pro" onclick="window.location.href='login.html'">S'abonner maintenant</button>
+            </div>
+        </div>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
